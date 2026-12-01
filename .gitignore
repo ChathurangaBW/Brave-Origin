@@ -11,3 +11,27 @@ tools/
 resources/
 *.ps1
 qa-results/
+
+# Local secrets and credentials must not be committed.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+credentials.json
+credentials*.json
+secrets.json
+secrets.*
+*.kdbx
+.npmrc
+.pypirc
+.netrc
